@@ -1,0 +1,49 @@
+A2M2
+Engagement Qlty Review
+- an obj eval of sig judgements/concl reached by eng
+	- rev prior to report release, performed by partner/personnel appointed other than ppl of eng team
+	- QMS outline when req, req related to apptmnt/eligibility of reviewer, resp related to performance of rev 
+- Applicability
+	- maybe req by law/reg for some or to address 1+ qlty risks
+		- some
+			- gov orgs, orgs op in industries like bank/fin instit, orgs under mgmt of court (eg entity in liquidation)
+		- 1+ qlty risks
+			- eng high lvl complexity/judgement, or sig issues id
+			- judgement applied in det if rev req/approp and nature, extent, timing of eng qlty reviewer's procedures
+- Appoint Reviewer
+	- firm est pol/proc w crit for eligibility 
+		- not member of eng team
+		- approp competence/capabilities 
+		- complies w all ethical req, incl indep req
+		- complies w all relevant law/req related to eligibility
+	- req also apply to indiv assisting reviewer 
+	- reviewer takes overall resp for review, det approp supervision lvl of indiv assisting
+- Reviewer Impairment
+	- firm pol/proc to address reviewer impairments, incl process to id replacement
+		- ▲ in eng circum resulting in reviewer lacking approp competence/capabilities to perform review
+		- ▲ in resp of reviewer maybe resulting in lack of sufficient time to approp do resp
+		- other circum id by reviewer resulting in det that ability impaired
+- Perform
+	- read, obtain info abt nature/circum of entity/eng, incl consider info realted to firm's monitor/remediation process. info related to id deficiencies considered
+	- discuss sig matters/judgements related to performance of eng w eng partners/members
+	- rev selected doc related to sig judgements/complex eng areas
+	- eval basis for eng partner's det that relevant ethical/indep req fulfilled 
+	- eval if approp consultation taken place on diff matters/opinion diffs
+	- GAAS eng, eval eng partner's basis for det involvement in eng is suff, therefore concl approp
+	- rev FS, KAM, fin info, subj matter, as approp, depending on eng type
+	- reviewer resp for notif eng partner if any concerns related to sig judgements/concl arise
+		- concerns unresolveable, reviewer notif firm that rev cant be completed
+		- eng report cant be released by partner until qlty rev complete, reviewer notifs that req related to review fulfilled
+- Document
+	- firm est pol/proc req reviewer to take resp for documenting review
+	- documentation suff to let experienced practitioner w/o context understand nature, extent, timing of proced performed, to understand concl reached in performing review
+	- documentation incl
+		- names of reviewer, indiv assisting
+		- an identification of eng documentation reviewed
+		- basis for reviewer's det of if review completed in accordance w SQMS
+		- notifs on concerns id w respect to sig judgements
+		- notifs of review completion
+		- date of completion
+![[Pasted image 20261216192432.png]]
+
+- 

@@ -1,0 +1,59 @@
+A2M2
+QC= qlty ctrl
+#### Qlty Ctrl Stndrds for Issuer Audtr
+- PCAOB QC stndrds est req for registered public acct firms
+	- stndrds primarily consistent w SQMS req, est risk based approach to qlty mgmt
+	- incl
+		- est qlty obj
+		- id, assess qlty risks
+		- DnI qlty responses
+	- stndrds consist of same 8 integrated components (REAL MICE) as SQMS
+- Selected Specified Responses by Component
+	- Governance/leadership
+		- firm est, maintain clear resp lines w.in QC sys
+		- DnI, maintain pol for potential noncompliance w prof,legal,firm req incl process/resp for
+			- receiving/investigating/addressing complaints
+	- Ethics/Independence
+		- firm DnI, maintain pol/proc to address ethics/indep req incl
+			- id, address indep related issues
+			- perform consultations as needed for indep/ethical issues
+			- monitor compliance, address ethics/indep violations
+		- firm est pol to id relations/arrangements that may impair indep incl
+			- maintain restricted entity lists
+			- periodic rev, confirmational process where emplee certify indep compliance
+		- policies made avail to firm personnel, others working on firm behalf
+		- mandatory training on indep/ethical req prov upon initial employment, at least annually thereafter
+	- Acceptance, Continuance
+		- firm design pol/proc to address situations where info becomes avail after accept/cont eng that woulda caused firm to decline engagement
+	- Resources
+		- firms DnI, maintain pol/proc
+			- for personnel to adhere to approp conduct stdrds
+			- ensure eng partner, other firm personnel maintain competence 
+		- firm prov mandatory training, at least annually, on applicable legal/prof req
+		- firm conducts periodic performance eval of personnel resp+accountable for overall QC sys, incl outcomes related to eval of it 
+		- firm est pol ensuring
+			- personnel hold approp license/qualifications
+			- tech resources w necessary capacity, integrity, resiliency, avail, reliability, security to enable QC sys op
+	- Info/Comms
+		- firm comms, in writing, pol/proc related to QC sys op + perf of engagements to personnel/others
+		- firm comms info related to monitoring/remediation to let personnel take timely action
+		- comms results of annual eval of QC sys to 
+			- partners, shareholders, members, other principals, BoD/equiv
+	- Additional Req for Firms Who Issue Reports for 100+ Issuers during calendar yr
+		- ![[Pasted image 20261215210830.png]]
+	- Annual Eval of QC Sys for Issuer Audtr
+		- firms req to eval effectiveness of QC sys annually, as of Sep30 of each yr
+		- firm concludes that QC sys is
+			- effective
+			- effective w exception of 1+ unremediated QC deficiencies
+			- not effective (1+ major deficiencies)
+		- QC deficiency = shows that
+			- likelihood of not achieving reasonable assurance obj, or 1+ qlty obj, not reduced to acceptably low lvl
+			- QC deficiency maybe when noncompliance w qlty mgmt stdrds is obsv
+		- major QC deficiency
+			- unremiediated QC defic, alone/combined that...
+			- severely reduces likelihood fo achieving reasonable assurance obj/1+ qlty obj
+	- Annual Reporting to PCAOB
+		- audtrs of issuers req to report annually to PCAOB on Form QC results of eval of QC sys no later than Nov30 each yr
+	- Doc Req for Issuer Audtr
+		- documentation assembled for retention by Dec14 of each yr and retained for period of 7yrs from QC completion date unless longer period req by law
